@@ -1,1 +1,0 @@
-Jag har börjat att planera mitt arbete, jag har brytit ner problemet till små problem så jag börjar med att lösa ett problem i taget. Tills nästa gång ska jag försöka göra trello arbetet och börja med koden. 
