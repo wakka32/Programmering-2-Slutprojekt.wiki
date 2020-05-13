@@ -8,3 +8,5 @@ Idag har jag gjort mitt trello bord, jag har även tänkt på hur mitt Internet 
 2020-05-05
 
 Idag har jag börjat med kodningen, jag har kommit en bit på spelplanen och är snart klar med det, jag stötte på några problem som tex att jag satt fast och visste inte riktigt hur jag skulle komma vidare, men fick hjälp av Magnus som gjorde så jag kunde fortsätta. Nästa vecka blir det att fixa så nätverk funkar samt arbeta vidare med mitt GUI så jag kan spela spelet över internet med en annan människa. 
+
+2020-05-12 Idag har jag fokuserat på bara att koda, jag började med att fixa lite problem som jag hade uppstått från förra veckan, efter jag hade fixat det så gick jag över med att fortsätta att utveckla mitt gui samt få spelplanen klar. Det slutade med att jag fick en liten svart 10x10 ruta som är då min spelplan. Sedan så började jag även med fartygen där jag tog mig hjälp av en youtube video för att förstå vad jag skulle göra. Nästa vecka gäller det att skriva dokumentation och fixa en databas.
